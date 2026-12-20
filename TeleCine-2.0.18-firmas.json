@@ -1,0 +1,4 @@
+{
+  "payload": "{\"app\":\"TeleCine\",\"assets\":{\"TeleCine-2.0.18-Quest-3D.apk\":{\"sha256\":\"d6db893075ea85d37fda9eaadb1d4aa43ae6271bfa368ba037a00720ea90be86\",\"size\":164206900},\"TeleCine-2.0.18-Universal.apk\":{\"sha256\":\"7b1a9fd28a2a3af971a14aefe3eabf3b95cf1489b184311da267597b382925f8\",\"size\":188646501},\"TeleCine-2.0.18-Windows-x64.exe\":{\"sha256\":\"20f327364d6690cf616bbb9cb30b99c989c6656a864157c3760298df1ddbb220\",\"size\":353814041},\"TeleCine-2.0.18-x86_64.AppImage\":{\"sha256\":\"819dd60541cba5deaf824d31c0eaadc6cc28c2c45708a6f5f6a81743970b29c2\",\"size\":186456568},\"TeleCine-iPad-2.0.18-sin-firmar.ipa\":{\"sha256\":\"462b3280abf42912e91f4786055633c2b8ac67e4f34e35d5b69b321ef0aa6d08\",\"size\":60014483}},\"format\":\"sunrise-release-v1\",\"version\":\"2.0.18\"}",
+  "signature": "x2iObdsFvxnIL/UKDMkUN03XdKmqDV+ui8W9MWJTCasTmZnSvevRCiXigKG0H7EKQvZS7h1DPLIGqMuiqnSTAQ=="
+}
