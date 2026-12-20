@@ -1,0 +1,4 @@
+{
+  "payload": "{\"app\":\"TeleBackup\",\"assets\":{\"TeleBackup-0.6.2-Ubuntu-24.04-x86_64.AppImage\":{\"sha256\":\"245f83e86dffafdb227ef1a30b164df4688c482e1a0cfba69490f88cf69466a2\",\"size\":63535608},\"TeleBackup-0.6.2-Windows-x64.exe\":{\"sha256\":\"3ef0608942d79b01d1bb6cb5086585a7f3cde1ead082d11607cc02931964d14a\",\"size\":132725290},\"TeleBackup-0.6.2-x86_64.AppImage\":{\"sha256\":\"107bbfddbb81a7b968f81e89df06cd814a4c8c116437d5a7e54a2eef60f85c03\",\"size\":73607672}},\"format\":\"sunrise-release-v1\",\"version\":\"0.6.2\"}",
+  "signature": "sFOmeqvFt3aa6/tVpj5O6/BjwlzEsJDXCHC3Tu9BjwShNUZKYNb28vL5RuQsAOW6bka4+Su7QfuNz2Va9Xj8Cg=="
+}
