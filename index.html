@@ -184,6 +184,9 @@ summary::-webkit-details-marker{display:none}
 .records details[open] summary:after{content:'−'}
 .records details+details{border-top:1px solid #ffffff0f}
 .records small{color:var(--dim)}
+footer.wrap{flex-wrap:wrap;gap:8px 20px}
+footer .tour{color:#ffbd7f;text-underline-offset:3px}
+footer .tour:focus-visible{outline:3px solid #ffbd7f;outline-offset:3px}
 footer.wrap{margin-top:32px;border-top:1px solid #ffffff14;padding:13px 0 24px;font-size:14px;color:#a6a4b1}
 #status{display:flex;align-items:center;gap:9px}
 #status.ready:before{content:'';width:7px;height:7px;border-radius:50%;background:#79dcb6;box-shadow:0 0 9px #67d9ad47}
@@ -371,7 +374,7 @@ code{font:13px/1.6 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:any
   </div>
  </section>
 </main>
-<footer class="wrap"><span id="status">Comprobando firmas…</span><button class="quiet" id="keyinfo"><svg class="icon"><use href="#key"/></svg>Clave pública</button></footer>
+<footer class="wrap"><span id="status">Comprobando firmas…</span><a class="tour" href="https://milnits.com/telecine.html" target="_blank" rel="noopener noreferrer">Ver TeleCine en vídeo en MilNits</a><button class="quiet" id="keyinfo"><svg class="icon"><use href="#key"/></svg>Clave pública</button></footer>
 <dialog id="modal" aria-labelledby="modalTitle">
  <div class="dialogbar"><h2 id="modalTitle"></h2><button class="quiet" id="dismiss" aria-label="Cerrar"><svg class="icon"><use href="#close"/></svg></button></div>
  <div id="instructions">
